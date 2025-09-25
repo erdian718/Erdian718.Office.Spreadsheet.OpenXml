@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Erdian718.Office.Spreadsheet</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Erdian718.Office.Spreadsheet\Erdian718.Office.Spreadsheet\Erdian718.Office.Spreadsheet.csproj" />
+  </ItemGroup>
+
+</Project>
